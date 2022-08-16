@@ -1,4 +1,4 @@
-Welcome to the task-5-ai-ROS-theArm wiki!
+Welcome to the task-5-Ai-Robot-Arm-PKG-Rvizwiki!
 
 for this task it will be contains more than steps starting with downloading robot PKG then installing Rviz then open the PKG on Rviz lastly installing blender to manipulate the robot arm using Blender and the files 
 
